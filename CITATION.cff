@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you refer to this analysis, please cite it as below."
+title: "Enforcing the EU AI Act's Open-Source Provisions Within and Beyond the Union"
+abstract: "A legislative analysis of how the European Union intends to enforce the AI Act's requirements for AI released under free and open-source licences, within the Union and extraterritorially. It argues that reliance on providers' self-assessment and limited verification capacity make partial compliance likely, and that non-EU open-source providers without an EU establishment may fall outside the practical reach of enforcement."
+authors:
+  - family-names: "Cerqueira Da Costa"
+    given-names: "Antoine"
+date-released: "2026-03-22"
+license: CC-BY-4.0
+keywords:
+  - "EU AI Act"
+  - "open-source AI"
+  - "general-purpose AI"
+  - "AI Office"
+  - "enforcement"
+  - "extraterritoriality"
+  - "Brussels Effect"
+  - "GDPR"
+preferred-citation:
+  type: report
+  title: "Enforcing the EU AI Act's Open-Source Provisions Within and Beyond the Union"
+  authors:
+    - family-names: "Cerqueira Da Costa"
+      given-names: "Antoine"
+  year: 2026
+  month: 3
+  notes: "Legislative analysis, The Law of Transnational Governance"
+  institution:
+    name: "EUI School of Transnational Governance, European University Institute"
